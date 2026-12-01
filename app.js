@@ -234,7 +234,7 @@ function header(){
     return `<div class="nav-item"><a class="top" data-nav="${n.k}" href="#${n.k}">${cat.n}</a>
       <div class="mega"><div class="mega-img">${shot(hero,hero.colors[0],0,cat.bg)}</div><div><h4>${cat.n}</h4><ul>${prods.map(p=>`<li><a href="#p-${p.id}">${p.name}</a></li>`).join("")}</ul><a class="shop-all" href="#${n.k}">Shop all ${cat.short.toLowerCase()}</a></div></div></div>`;
   }).join("");
-  return `<div class="promo"><div class="inner wrap"><strong>Winter Sale</strong><span>Up to 25% off selected wallets. Ends in</span><div class="timer" id="timer"></div></div></div>
+  return `<div class="promo"><div class="inner wrap"><strong>Winter Sale</strong><span class="msg">Up to 25% off selected wallets. Ends in</span><div class="timer" id="timer"></div></div></div>
   <header class="header"><div class="inner wrap">
     <button class="icon-btn burger" data-open="menu" aria-label="Open menu">${I.menu}</button>
     <a class="logo" href="#home" aria-label="${BRAND} Leather Co. home">${logoMark}<span>${BRAND}<small>Leather Co.</small></span></a>
